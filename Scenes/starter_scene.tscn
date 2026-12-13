@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://do8qmwn7rcjan"]
+
+[ext_resource type="Script" uid="uid://c3jlrsv2h32ys" path="res://Scripts/starter_scene.gd" id="1_67ihr"]
+
+[node name="StarterScene" type="Node2D" unique_id=1562406059]
+script = ExtResource("1_67ihr")
+
+[node name="Info" type="Label" parent="." unique_id=535185057]
+offset_top = 120.0
+offset_right = 1152.0
+offset_bottom = 197.0
+theme_override_font_sizes/font_size = 56
+text = "Junk Schmuck Extravaganza"
+horizontal_alignment = 1
+
+[node name="StartGameButton" type="Button" parent="." unique_id=1537985017]
+offset_left = 384.0
+offset_top = 464.0
+offset_right = 768.0
+offset_bottom = 584.0
+theme_override_font_sizes/font_size = 42
+text = "Start Game"
+
+[node name="Label" type="Label" parent="." unique_id=364372889]
+offset_left = 192.0
+offset_top = 304.0
+offset_right = 960.0
+offset_bottom = 448.0
+theme_override_font_sizes/font_size = 26
+text = "\"You know how weapons work normally and don't threaten to destroy the fabric of reality? Yeah, me neither\"
+- The Cranker"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[connection signal="pressed" from="StartGameButton" to="." method="_on_start_game_button_pressed"]

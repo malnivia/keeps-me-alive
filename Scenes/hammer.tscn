@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dtwiyv05yuuov"]
+
+[ext_resource type="Script" uid="uid://boa6f0b88c8bx" path="res://Scripts/hammer.gd" id="1_010gp"]
+[ext_resource type="Texture2D" uid="uid://cllthep0ejdw2" path="res://Art/weapon10.webp" id="1_kxv3n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_010gp"]
+size = Vector2(93.44064, 126.4906)
+
+[node name="Hammer" type="Node2D" unique_id=1220997657]
+script = ExtResource("1_010gp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1504660988]
+position = Vector2(136.00002, -8)
+scale = Vector2(0.17685306, 0.16644993)
+texture = ExtResource("1_kxv3n")
+flip_h = true
+
+[node name="AttackZone" type="Area2D" parent="." unique_id=1165327687]
+position = Vector2(119.999985, -2.0000114)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackZone" unique_id=1767591185]
+position = Vector2(21.938766, -2.416572)
+rotation = 0.41364303
+shape = SubResource("RectangleShape2D_010gp")
+
+[connection signal="area_entered" from="AttackZone" to="." method="_on_attack_zone_area_entered"]

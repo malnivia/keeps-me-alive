@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://onybs3qeeqdt"]
+
+[ext_resource type="Script" uid="uid://bgusflv1dq3do" path="res://Scripts/settings.gd" id="1_x2hje"]
+
+[node name="Settings" type="Node2D" unique_id=1670474149]
+script = ExtResource("1_x2hje")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=127190091]
+z_index = -1
+offset_left = -640.0
+offset_top = -392.0
+offset_right = 656.0
+offset_bottom = 384.0
+color = Color(0, 0, 0, 0.5176471)
+
+[node name="ResumeButton" type="Button" parent="." unique_id=2033446663]
+offset_left = -168.0
+offset_top = -192.0
+offset_right = 181.99988
+offset_bottom = -92.0
+theme_override_font_sizes/font_size = 64
+text = "Resume"
+
+[node name="GuideButton" type="Button" parent="." unique_id=257676738]
+offset_left = -168.0
+offset_top = -56.0
+offset_right = 181.99988
+offset_bottom = 44.0
+theme_override_font_sizes/font_size = 64
+text = "Help :)"
+
+[node name="ExitButton" type="Button" parent="." unique_id=734660282]
+offset_left = -168.0
+offset_top = 80.0
+offset_right = 181.99988
+offset_bottom = 180.0
+theme_override_font_sizes/font_size = 64
+text = "Exit"
+
+[connection signal="pressed" from="ResumeButton" to="." method="_on_resume_button_pressed"]
+[connection signal="pressed" from="ExitButton" to="." method="_on_exit_button_pressed"]

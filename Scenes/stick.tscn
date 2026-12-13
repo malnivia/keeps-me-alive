@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://t7btjwoxauiq"]
+
+[ext_resource type="Script" uid="uid://dix5okkpy8kbu" path="res://Scripts/stick.gd" id="1_is1w6"]
+[ext_resource type="Texture2D" uid="uid://dakksfd5kka3t" path="res://Art/weapon0.webp" id="2_is1w6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pfp2k"]
+size = Vector2(43.603184, 99.8718)
+
+[node name="Stick" type="Node2D" unique_id=165797455]
+script = ExtResource("1_is1w6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2051136866]
+position = Vector2(136.00002, -8)
+scale = Vector2(0.17685306, 0.16644993)
+texture = ExtResource("2_is1w6")
+flip_h = true
+
+[node name="AttackZone" type="Area2D" parent="." unique_id=199337267]
+visible = false
+position = Vector2(119.999985, -2.0000114)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackZone" unique_id=1357796026]
+position = Vector2(2.9243088, 3.7719324)
+rotation = 0.41364303
+shape = SubResource("RectangleShape2D_pfp2k")
+
+[connection signal="area_entered" from="AttackZone" to="." method="_on_attack_zone_area_entered"]

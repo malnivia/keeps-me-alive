@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dmukb4hpqt4dr"]
+
+[ext_resource type="Script" uid="uid://baeij2h825dje" path="res://Scripts/projectile.gd" id="1_wkbwq"]
+[ext_resource type="Texture2D" uid="uid://bv16dmmrjnr4j" path="res://Art/bullet.png" id="2_0rlxx"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_kcpg1"]
+radius = 31.016125
+
+[node name="Projectile" type="Area2D" unique_id=283762584]
+script = ExtResource("1_wkbwq")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1600010263]
+self_modulate = Color(5.77569e-06, 0.9555065, 0.9555791, 1)
+position = Vector2(1.1920929e-07, 0)
+scale = Vector2(0.77, 0.76)
+texture = ExtResource("2_0rlxx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=546234503]
+visible = false
+shape = SubResource("CircleShape2D_kcpg1")
+
+[node name="Lifetime" type="Timer" parent="." unique_id=407854935]
+wait_time = 2.0
+autostart = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Lifetime" to="." method="_on_lifetime_timeout"]

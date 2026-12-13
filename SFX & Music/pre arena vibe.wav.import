@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dvb81u08a6cx4"
+path="res://.godot/imported/pre arena vibe.wav-fb19edef874b881f689af328281eb127.sample"
+
+[deps]
+
+source_file="res://SFX & Music/pre arena vibe.wav"
+dest_files=["res://.godot/imported/pre arena vibe.wav-fb19edef874b881f689af328281eb127.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=2
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

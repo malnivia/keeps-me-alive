@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c10pm31derk6k"
+path="res://.godot/imported/gamblerjam v01a.wav-0fb2c63a7eb873105253a85db0c06097.sample"
+
+[deps]
+
+source_file="res://SFX & Music/gamblerjam v01a.wav"
+dest_files=["res://.godot/imported/gamblerjam v01a.wav-0fb2c63a7eb873105253a85db0c06097.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=2
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

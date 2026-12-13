@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bkotrgd24wfa8"]
+
+[ext_resource type="Script" uid="uid://bln28wf4i47ug" path="res://Scripts/death_screen.gd" id="1_8hps1"]
+
+[node name="DeathScreen" type="Control" unique_id=2146282229]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(28.8191, 16.320002)
+script = ExtResource("1_8hps1")
+
+[node name="Label" type="Label" parent="." unique_id=1064851131]
+layout_mode = 0
+offset_left = 4.5108976
+offset_top = 0.79656863
+offset_right = 286.5109
+offset_bottom = 83.79657
+scale = Vector2(0.10840133, 0.13309032)
+theme_override_font_sizes/font_size = 60
+text = "YOU DIED"
+
+[node name="Button" type="Button" parent="." unique_id=1451398023]
+layout_mode = 0
+offset_left = 8.640104
+offset_top = 16.05392
+offset_right = 286.6401
+offset_bottom = 107.053925
+scale = Vector2(0.08533637, 0.10361124)
+theme_override_font_sizes/font_size = 60
+text = "Try Again"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

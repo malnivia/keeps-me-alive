@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bdr23gujsy5fl"]
+
+[ext_resource type="Script" uid="uid://tfonhures7b3" path="res://Scripts/shooter.gd" id="1_4nemj"]
+[ext_resource type="PackedScene" uid="uid://dmukb4hpqt4dr" path="res://Scenes/projectile_enemy.tscn" id="2_43vmh"]
+[ext_resource type="Texture2D" uid="uid://cl0smot572ixg" path="res://Art/dummy.webp" id="3_4nemj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]
+size = Vector2(128, 168)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_riqys"]
+size = Vector2(862.49963, 477.41925)
+
+[node name="Shooter" type="Area2D" unique_id=179389587 groups=["Enemy"]]
+script = ExtResource("1_4nemj")
+bullet = ExtResource("2_43vmh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1608355597]
+position = Vector2(16, 16)
+scale = Vector2(0.59375, 0.453125)
+texture = ExtResource("3_4nemj")
+
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=825197804]
+visible = false
+position = Vector2(0, -12)
+shape = SubResource("RectangleShape2D_bhunq")
+
+[node name="DetectionRange" type="Area2D" parent="." unique_id=923900416 groups=["Enemy"]]
+visible = false
+scale = Vector2(1.5600019, 2.52)
+
+[node name="DetectionCollision" type="CollisionShape2D" parent="DetectionRange" unique_id=685566438]
+position = Vector2(-1.0416821, -4.838718)
+scale = Vector2(0.36273187, 0.36108944)
+shape = SubResource("RectangleShape2D_riqys")
+
+[node name="ShootCD" type="Timer" parent="." unique_id=1344903802]
+wait_time = 0.5
+autostart = true
+
+[node name="BulletOrigin" type="Marker2D" parent="." unique_id=1335068005]
+
+[node name="StopAnimation" type="Timer" parent="." unique_id=1000029577]
+wait_time = 0.3
+
+[connection signal="body_entered" from="DetectionRange" to="." method="_on_detection_range_body_entered"]
+[connection signal="body_exited" from="DetectionRange" to="." method="_on_detection_range_body_exited"]
+[connection signal="timeout" from="ShootCD" to="." method="_on_shoot_cd_timeout"]
+[connection signal="timeout" from="StopAnimation" to="." method="_on_stop_animation_timeout"]

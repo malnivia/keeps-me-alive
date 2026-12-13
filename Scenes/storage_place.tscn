@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://bh0gucej28h0l"]
+
+[ext_resource type="Script" uid="uid://odgwp1fxlea" path="res://Scripts/storage_place.gd" id="1_ahex0"]
+
+[node name="StoragePlace" type="Node2D" unique_id=1420777849]
+script = ExtResource("1_ahex0")
+
+[node name="Slot1" type="Node2D" parent="." unique_id=1119171870]
+
+[node name="Selected" type="ColorRect" parent="Slot1" unique_id=267695506]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 104.0
+offset_bottom = 104.0
+
+[node name="Bg" type="Panel" parent="Slot1" unique_id=533002816]
+offset_right = 112.0
+offset_bottom = 112.0
+
+[node name="Sprite2D" type="Sprite2D" parent="Slot1" unique_id=1248248858]
+
+[node name="Slot2" type="Node2D" parent="." unique_id=668400312]
+position = Vector2(112, 0)
+
+[node name="Selected" type="ColorRect" parent="Slot2" unique_id=1202026317]
+visible = false
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 104.0
+offset_bottom = 104.0
+
+[node name="Bg" type="Panel" parent="Slot2" unique_id=584253711]
+offset_right = 112.0
+offset_bottom = 112.0
+
+[node name="Sprite2D" type="Sprite2D" parent="Slot2" unique_id=1947568354]

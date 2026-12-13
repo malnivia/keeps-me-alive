@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="weapon" format=3 uid="uid://7pguvfq3aicv"]
+
+[ext_resource type="Script" uid="uid://bflwjyax4crd2" path="res://Scripts/weapon.gd" id="1_udx3s"]
+
+[resource]
+script = ExtResource("1_udx3s")
+damage = 3
+name = "Stick"
+metadata/_custom_type_script = "uid://bflwjyax4crd2"

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b4ywq5kay2d54"]
+
+[ext_resource type="Script" uid="uid://dah56k7k5tbld" path="res://Scripts/character_weapon.gd" id="1_y8pab"]
+[ext_resource type="PackedScene" uid="uid://t7btjwoxauiq" path="res://Scenes/stick.tscn" id="2_gmp1x"]
+
+[node name="CharacterWeapon" type="Node2D" unique_id=917979555]
+script = ExtResource("1_y8pab")
+weapon_to_equip = ExtResource("2_gmp1x")
